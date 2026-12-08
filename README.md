@@ -1,4 +1,4 @@
-# Udemy Agentic AI
+# Agentic AI
 
 A collection of standalone Python exercises for learning the building blocks of LLM and agent applications. The examples use Google's Gemini models through both the Google GenAI SDK and OpenAI-compatible APIs, plus LangChain, LangGraph, vector stores, queues, and external services.
 
